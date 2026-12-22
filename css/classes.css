@@ -1,0 +1,6 @@
+.back{display:inline-flex;gap:4px;align-items:center;color:var(--mu);margin:4px 0 10px}
+.code{font-family:monospace;background:var(--s2);border-radius:8px;padding:1px 8px;direction:ltr;display:inline-block}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.kpi{background:var(--s);border:1px solid var(--ln);border-radius:14px;padding:10px;text-align:center}.kpi b{display:block;font-size:18px}.kpi span{font-size:11px;color:var(--mu)}
+.perf{display:flex;align-items:flex-end;gap:5px;height:90px}.perf div{flex:1;background:var(--ac);border-radius:6px 6px 0 0;min-height:4px}
+.inline{display:flex;gap:8px;flex-wrap:wrap}.inline input{flex:1;min-width:0;border:1px solid var(--ln);background:var(--s2);border-radius:12px;padding:9px}

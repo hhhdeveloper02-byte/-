@@ -1,0 +1,6 @@
+.phead{display:flex;align-items:center;gap:12px}.phead h1{margin:0;font-size:18px}.phead .badge{margin-inline-start:auto}
+.avatar.big{width:52px;height:52px;font-size:22px;display:grid;place-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{display:inline-flex;align-items:center;gap:4px;background:var(--rose-soft);border-radius:20px;padding:2px 4px 2px 12px;font-size:12px}
+.tag button{width:20px;height:20px;border-radius:50%;display:grid;place-items:center}.tag i,.tag svg{width:12px;height:12px}
+.done{text-decoration:line-through;color:var(--mu)}

@@ -1,0 +1,94 @@
+/* نمرات: سه رنگ ملایم (سبز / زرد / قرمز) + حالت «بدون نمره» */
+:root{--tg-bg:#d9efe0;--tg-tx:#2c7048;--ty-bg:#faf0c8;--ty-tx:#85650a;--tr-bg:#fcddd8;--tr-tx:#b42318;--tn-bg:rgba(82,138,190,.14);--tn-tx:#528abe}
+body.dark{--tg-bg:rgba(104,196,141,.2);--tg-tx:#9fdcb8;--ty-bg:rgba(236,200,92,.2);--ty-tx:#efd78a;--tr-bg:rgba(238,120,114,.2);--tr-tx:#f2aaa6;--tn-bg:rgba(255,255,255,.07);--tn-tx:#aca79a}
+.gr.g,.gr.t-g,body .gr.g,body .gr.t-g{background:var(--tg-bg);color:var(--tg-tx);box-shadow:none}
+.gr.y,.gr.t-y,body .gr.y,body .gr.t-y{background:var(--ty-bg);color:var(--ty-tx);box-shadow:none}
+.gr.r,.gr.t-r,body .gr.r,body .gr.t-r{background:var(--tr-bg);color:var(--tr-tx);box-shadow:none}
+.gr.none,body .gr.none{background:var(--tn-bg);color:var(--tn-tx);box-shadow:none}
+.badge.gr.g,.badge.gr.y,.badge.gr.r,.badge.gr.none,.sc.gr{font-weight:700}
+body.dark .badge.gr.g,body.dark .gr.t-g{background:var(--tg-bg);color:var(--tg-tx)}
+body.dark .badge.gr.y,body.dark .gr.t-y{background:var(--ty-bg);color:var(--ty-tx)}
+body.dark .badge.gr.r,body.dark .gr.t-r{background:var(--tr-bg);color:var(--tr-tx)}
+.sc-in.gr{border-color:transparent;font-weight:700}
+.sc.gr.none{min-width:42px}
+.lg3 span:before{display:none}
+.lg3 span{padding:2px 10px;border-radius:12px;font-weight:600}
+.lg-g{background:var(--tg-bg);color:var(--tg-tx)}.lg-y{background:var(--ty-bg);color:var(--ty-tx)}.lg-r{background:var(--tr-bg);color:var(--tr-tx)}.lg-n{background:var(--tn-bg);color:var(--tn-tx)}
+/* کارت تعداد دانش‌آموزان — رنگ ملایم‌تر با گرادینت */
+.stats .stat:not(.dk){background:linear-gradient(135deg,#cac3b1 0%,#aba699 52%,#999383 100%);color:#fff}
+body.dark .stats .stat:not(.dk){background:linear-gradient(135deg,#437bb1 0%,#386692 55%,#2a567f 100%)}
+.stats .stat:not(.dk) .mini em{background:rgba(255,255,255,.22)}
+/* پنجره اعلان داخل صفحه */
+.dlg-bg{position:fixed;inset:0;z-index:400;background:rgba(0,43,85,.5);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);display:grid;place-items:center;padding:20px;opacity:0;transition:opacity .15s}
+.dlg-bg.on{opacity:1}
+.dlg{background:var(--s);color:var(--tx);width:min(380px,100%);border-radius:22px;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,.3);transform:translateY(8px) scale(.97);transition:transform .15s}
+.dlg-bg.on .dlg{transform:none}
+.dlg p{margin:0 0 14px;line-height:1.9;font-size:14px;font-weight:600}
+.dlg-in{width:100%;border:1px solid var(--ln);background:var(--s2);color:var(--tx);border-radius:12px;padding:10px;margin-bottom:14px}
+.dlg-b{display:flex;gap:8px;justify-content:flex-end}
+.dlg-b .btn{justify-content:center;min-width:90px}
+/* آیکون‌های شاخص: زرشکی */
+:root{--zr:#396794;--zr-bg:#f5f2eb}
+body.dark{--zr:#c1baa9;--zr-bg:rgba(239,235,225,.07)}
+.sv-ic i,.sv-ic svg,
+.it i,.it svg,body.dark .it i,body.dark .it svg,
+.h-ic,.card h3>i,.card h3>svg,.sec h2>i,.sec h2>svg,.sv-sec>i,.sv-sec>svg,
+.dc-empty i,.dc-empty svg,.dc-drop i,.dc-drop svg,
+.hero-ic i,.hero-ic svg{color:var(--zr);stroke:var(--zr)}
+.it,body.dark .it,.sv-ic,body.dark .sv-ic{background:var(--zr-bg);color:var(--zr)}
+.hero-ic i,.hero-ic svg{color:#e5e0d4;stroke:#e5e0d4}
+.row>i,.row>svg{color:var(--zr)}
+/* حالت تاریک: زمینه آیکون کرمی، خود آیکون مشکی */
+body.dark .it,body.dark .sv-ic{background:#eae6db;border-color:transparent}
+body.dark .it i,body.dark .it svg,body.dark .sv-ic i,body.dark .sv-ic svg{color:#002b55;stroke:#002b55}
+body.dark .h-ic,body.dark .card h3>i,body.dark .card h3>svg,body.dark .sec h2>i,body.dark .sec h2>svg,body.dark .sv-sec>i,body.dark .sv-sec>svg,body.dark .dc-empty i,body.dark .dc-empty svg,body.dark .dc-drop i,body.dark .dc-drop svg,body.dark .row>i,body.dark .row>svg{color:#eae6db;stroke:#eae6db}
+/* حالت تاریک: درخشندگی (شاین) */
+body.dark .it,body.dark .sv-ic{background:linear-gradient(145deg,#f5f2ec 0%,#eae6db 45%,#d5cebd 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -2px 4px rgba(0,0,0,.12),0 0 14px rgba(234,230,219,.22),0 4px 10px rgba(0,0,0,.35)}
+body.dark .card,body.dark .cls-card{background-image:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,0) 45%);border:1px solid rgba(234,230,219,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 6px 18px rgba(0,0,0,.35)}
+body.dark .hero,body.dark .stats .stat{position:relative;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 24px rgba(0,0,0,.4),0 0 22px rgba(193,186,169,.14)}
+body.dark .hero:before,body.dark .stats .stat:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 38%);}
+body.dark .btn:not(.o):not(.d),body.dark .chip.on,body.dark .seg button.on{box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 0 16px rgba(234,230,219,.28)}
+body.dark .nav button.on i,body.dark .nav button.on svg,body.dark .avatar{box-shadow:0 0 14px rgba(234,230,219,.35)}
+body.dark .bar i{box-shadow:0 0 8px rgba(234,230,219,.45)}
+body.dark .h-ic,body.dark .card h3>i,body.dark .card h3>svg,body.dark .sec h2>i,body.dark .sec h2>svg,body.dark .sv-sec>i,body.dark .sv-sec>svg{filter:drop-shadow(0 0 4px rgba(234,230,219,.45))}
+body.dark .dlg{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 20px 50px rgba(0,0,0,.6),0 0 30px rgba(234,230,219,.08)}
+/* ===== اصلاح ریسپانسیو موبایل ===== */
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+img,svg,video,canvas{max-width:100%}
+.pg-svg{direction:ltr}.ch-t{font-size:11px}
+.row>span,.row>.rt,.card h3,.card b,.card small,.sheet-h b{min-width:0;overflow-wrap:anywhere}
+.row{gap:8px}
+.search{min-width:0}.search input{min-width:0}
+@media(max-width:899px){
+ input,select,textarea{font-size:16px!important}
+ .sheet{align-items:flex-end}
+ .sheet-box{width:100%;max-height:90dvh;padding:16px 14px calc(18px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+ .sheet-h{position:sticky;top:-16px;background:var(--s);z-index:2;padding:6px 0 8px;margin-top:-6px}
+ #sheetBody>.btn,#sheetBody>.xbtns>.btn,.sheet-box>#sheetBody>button.btn{width:100%;justify-content:center}
+ #sheetBody>.xbtns{display:flex;gap:8px}#sheetBody>.xbtns>.btn{flex:1}
+ .field input,.field select,.field textarea{width:100%}
+ .main{padding-inline:12px;padding-bottom:calc(108px + env(safe-area-inset-bottom))}
+ .nav{bottom:calc(10px + env(safe-area-inset-bottom));inset-inline:10px}
+ .composer{bottom:calc(92px + env(safe-area-inset-bottom))}
+ .toast{max-width:calc(100vw - 32px);text-align:center;bottom:calc(100px + env(safe-area-inset-bottom))}
+ .tools:not(.two){grid-template-columns:repeat(auto-fit,minmax(72px,1fr));gap:6px}
+ .tools:not(.two) .btn{font-size:10.5px;padding:9px 2px;line-height:1.5;min-height:62px;justify-content:center}
+ .tools.two{display:grid;grid-template-columns:1fr 1fr}.tools.two .btn{justify-content:center;font-size:12px;padding:10px 6px}
+ .tbl th,.tbl td{padding:9px 7px;font-size:12px}
+ .tbl td:nth-child(2),.tbl th:nth-child(2){position:sticky;inset-inline-start:0;background:var(--s);z-index:1;box-shadow:-6px 0 8px -6px rgba(0,0,0,.15);max-width:110px;overflow:hidden;text-overflow:ellipsis}
+ .tbl th:nth-child(2){background:var(--s2)}
+ .hero{padding:16px 14px}.hero h1{font-size:19px}
+ .stats .stat b{font-size:24px}
+ .stats{gap:8px}
+ .badge,.chip{white-space:nowrap}
+ .chips{overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips>*{flex:none}
+ .dlg{padding:18px 16px}.dlg-b .btn{flex:1}
+ .cls-grid,.sv-grid{gap:8px}
+}
+@media(max-width:380px){
+ .hdr{gap:6px}.hdr .ic{width:36px;height:36px}.avatar{width:36px;height:36px}
+ .stats .stat{padding:12px}.hero h1{font-size:17px}
+ .nav button{font-size:10px}
+ .sv-grid{grid-template-columns:repeat(3,1fr)}
+}

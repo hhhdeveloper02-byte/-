@@ -1,0 +1,11 @@
+/* پالت واحد منتورا: #002b55 · #528abe · #2f5a81 · #eae6db (فقط همین چهار رنگ و سایه‌روشن‌های آن‌ها) */
+.badge.g,.t-g{background:var(--ac);color:var(--onac)}
+.badge.y,.t-y{background:var(--G);color:var(--L)}
+.badge.r,.t-r{background:var(--M);color:var(--D)}
+.composer .ic.rec,.pl-t.low{background:var(--M);color:var(--D)}
+.opt.ok{border-color:var(--g);background:rgba(82,138,190,.14)}.opt.bad{border-color:var(--M);background:rgba(47,90,129,.18)}
+.btn.d{background:var(--M);color:var(--D)}
+.drw-bg{background:rgba(0,43,85,.55)}.sheet{background:rgba(0,43,85,.55)}
+.drw .sub{display:block;color:var(--mu);font-size:11px}
+.drw .grp{margin:10px 6px 2px;font-size:11px;color:var(--mu);font-weight:700}
+.drw-u.click{cursor:pointer}

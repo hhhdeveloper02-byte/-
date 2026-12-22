@@ -1,0 +1,124 @@
+/* ظاهر نهایی منتورا — مطابق بُرد SVG (00-board-all-screens.svg)
+   پالت: #002b55 · #2f5a81 · #528abe · #eae6db (+ سایه‌روشن‌های #f3f0e8 / #d1cab9 / #ded8c9)
+   کارت‌های کرم، دکمه‌های گرادیانی تیره، کارت‌های گلبهی و نوار ناوبری شناور */
+:root{
+ --bg:#eae6db;--s:#f3f0e8;--s2:#eae6db;--ln:#ded8c9;--mu:#2f5a81;--tx:#002b55;
+ --rim:linear-gradient(135deg,rgba(255,255,255,.95),rgba(82,138,190,.38) 32%,rgba(255,255,255,.12) 55%,rgba(82,138,190,.55));
+ --g-dark:linear-gradient(225deg,#2f5a81,#002b55);
+ --g-hero:linear-gradient(225deg,#002b55,#2f5a81);
+ --g-rose:linear-gradient(225deg,#9d9787,#528abe 55%,#3e72a3);
+ --sh:0 10px 24px rgba(0,43,85,.10);--shs:0 4px 10px rgba(0,43,85,.15);--rad:22px;
+}
+body.dark{
+ --bg:#002b55;--s:#08355e;--s2:#103f6a;--ln:#194974;--mu:#aca79a;--tx:#eae6db;
+ --rim:linear-gradient(135deg,rgba(255,255,255,.28),rgba(82,138,190,.45) 40%,rgba(255,255,255,.05) 60%,rgba(82,138,190,.6));
+ --g-dark:linear-gradient(225deg,#113f6c,#002b55);--g-hero:linear-gradient(225deg,#002b55,#2f5a81);
+ --sh:0 10px 24px rgba(0,0,0,.35);--shs:0 4px 10px rgba(0,0,0,.4);
+}
+html{background:var(--bg)}
+body{
+ background:
+  radial-gradient(70% 38% at 12% 0%,rgba(255,255,255,.65),transparent 70%),
+  radial-gradient(85% 45% at 100% 100%,rgba(82,138,190,.30),transparent 72%),
+  var(--bg);
+ background-attachment:fixed;
+}
+body.dark{
+ background:
+  radial-gradient(70% 38% at 12% 0%,rgba(82,138,190,.16),transparent 70%),
+  radial-gradient(85% 45% at 100% 100%,rgba(82,138,190,.20),transparent 72%),
+  var(--bg);
+ background-attachment:fixed;
+}
+/* کارت‌ها */
+.card,.dc-it,.cls-card,.tbl{
+ background:var(--s);border:1px solid rgba(255,255,255,.55);border-radius:var(--rad);box-shadow:var(--sh);position:relative;
+}
+body.dark .card,body.dark .dc-it,body.dark .cls-card,body.dark .tbl{border-color:rgba(82,138,190,.35);background:linear-gradient(160deg,#0b3863,#06315a)}
+.card h3,.sec h2{font-weight:800}
+.sec h2::before,.sv-sec::before{content:"";width:4px;height:18px;border-radius:3px;background:linear-gradient(#528abe,#2f5a81);flex:none}
+.sv-sec{border:0!important;padding-top:0!important}
+.row{border-bottom:1px solid var(--ln)}
+/* هدر */
+.hdr{background:transparent;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.ic,.search{background:var(--s);border:1px solid rgba(255,255,255,.55);box-shadow:var(--shs);border-radius:14px}
+body.dark .ic,body.dark .search{border-color:rgba(82,138,190,.3)}
+.hdr .avatar{background:linear-gradient(225deg,#528abe,#2f5a81);color:#eae6db;border:0;box-shadow:var(--shs)}
+.avatar{background:linear-gradient(225deg,#528abe,#2f5a81);color:#eae6db}
+/* دکمه‌ها */
+.btn{background:var(--g-dark);color:#eae6db;box-shadow:var(--shs);border-radius:14px}
+body.dark .btn{background:linear-gradient(225deg,#eae6db,#d1cab9);color:#002b55}
+.btn.o{background:var(--s);color:var(--tx);border:1px solid var(--ln);box-shadow:none}
+body.dark .btn.o{background:var(--s2);color:var(--tx);border-color:#204e79}
+.btn.d{background:var(--g-rose);color:#fff}
+/* چیپ و تب‌ها */
+.chip,.seg button{background:var(--s);border:1px solid rgba(255,255,255,.55);box-shadow:var(--shs);border-radius:20px}
+body.dark .chip,body.dark .seg button{border-color:rgba(82,138,190,.3)}
+.chip.on,.seg button.on{background:var(--g-dark);color:#eae6db;border-color:transparent}
+body.dark .chip.on,body.dark .seg button.on{background:linear-gradient(225deg,#eae6db,#d1cab9);color:#002b55}
+/* هیرو و کارت‌های آمار */
+.hero{background:var(--g-hero);color:#eae6db;box-shadow:var(--sh);border:1px solid rgba(255,255,255,.18);border-radius:24px}
+.hero:after{background:#528abe;opacity:.35}
+.hero-ic{background:rgba(234,230,219,.14);border:1px solid rgba(234,230,219,.22)}
+.stat{background:var(--g-rose);color:#fff;border-radius:24px;box-shadow:var(--sh);border:1px solid rgba(255,255,255,.2)}
+.stat.dk,.kg .stat:nth-child(4n+2),.kg .stat:nth-child(4n+3){background:linear-gradient(225deg,#113f6c,#002b55);color:#eae6db}
+body.dark .stat,body.dark .kg .stat:nth-child(4n+1),body.dark .kg .stat:nth-child(4n+4){color:#fff}
+.stat .mini em{background:rgba(255,255,255,.16)}
+/* آیکون‌ها */
+.it{background:var(--s2);color:var(--mu);border-radius:12px;border:1px solid rgba(255,255,255,.4)}
+body.dark .it{background:#113f6c;color:#eae6db;border-color:#204e79}
+.sv-ic{width:60px;height:60px;border-radius:18px;background:var(--s);border:1px solid rgba(255,255,255,.6);box-shadow:var(--shs)}
+body.dark .sv-ic{background:#093560;border-color:rgba(82,138,190,.3)}
+.sv-ic i,.sv-ic svg{color:#2f5a81;stroke-width:1.7}
+body.dark .sv-ic i,body.dark .sv-ic svg{color:#eae6db}
+.sv-sec{display:flex;align-items:center;gap:8px}
+/* نشان‌ها */
+.badge{background:#ded8c9;color:#002b55}
+body.dark .badge{background:#194974;color:#eae6db}
+.badge.g,.t-g{background:#002b55;color:#eae6db}
+body.dark .badge.g,body.dark .t-g{background:#eae6db;color:#002b55}
+.badge.y,.t-y{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 1px #528abe}
+.badge.r,.t-r{background:#528abe;color:#fff}
+/* ورودی‌ها */
+.field input,.field select,.f-in{background:var(--s2);border:1px solid var(--ln);border-radius:14px}
+body.dark .field input,body.dark .field select,body.dark .f-in{background:#103f6a;border-color:#204e79}
+.composer input{background:var(--s);border-radius:16px;box-shadow:var(--shs)}
+/* پیام‌ها */
+.msg.bot{background:var(--s);border-color:rgba(255,255,255,.55);box-shadow:var(--shs)}
+.msg.me{background:var(--g-dark);color:#eae6db}
+body.dark .msg.me{background:linear-gradient(225deg,#528abe,#2f5a81);color:#fff}
+/* ناوبری شناور پایین (موبایل) */
+@media(max-width:899px){
+ .main{padding-bottom:108px}
+ .nav{bottom:10px;inset-inline:12px;border:1px solid rgba(255,255,255,.6);border-radius:28px;background:var(--s);box-shadow:0 10px 28px rgba(0,43,85,.18);padding:8px 8px}
+ body.dark .nav{border-color:rgba(82,138,190,.4);background:#08355e;box-shadow:0 10px 28px rgba(0,0,0,.5)}
+ .nav button.on i,.nav button.on svg{background:var(--g-dark);color:#eae6db;border-radius:14px;padding:5px;width:36px;height:30px}
+ body.dark .nav button.on i,body.dark .nav button.on svg{background:linear-gradient(225deg,#528abe,#2f5a81);color:#fff}
+ .composer{bottom:92px}
+ .toast{bottom:100px}
+}
+@media(min-width:900px){
+ .nav{background:var(--s);box-shadow:var(--sh);border-color:var(--ln)}
+ .nav button.on{background:var(--g-dark)}
+ body.dark .nav button.on{background:linear-gradient(225deg,#528abe,#2f5a81);color:#fff}
+}
+.nav .brand b,.logo{background:var(--g-dark);color:#eae6db;box-shadow:var(--shs)}
+/* کشو منو */
+.drw{background:var(--s);border-inline-end:0;box-shadow:var(--sh)}
+.drw-u{background:var(--g-hero);color:#eae6db;border-radius:22px}
+.drw-u small{color:rgba(234,230,219,.75)}
+.drw button.mi.on{background:var(--g-dark)}
+/* ورود */
+.login{background:radial-gradient(80% 45% at 15% 0%,rgba(255,255,255,.7),transparent 70%),radial-gradient(90% 50% at 100% 100%,rgba(82,138,190,.38),transparent 72%),#eae6db}
+body.dark .login{background:radial-gradient(80% 45% at 15% 0%,rgba(82,138,190,.2),transparent 70%),#002b55}
+.login-box{background:var(--s);box-shadow:var(--sh);border:1px solid rgba(255,255,255,.6);border-radius:26px}
+.role{background:var(--s2)}
+.role.on{background:#e6e1d4;border-color:#528abe}
+body.dark .role.on{background:#214f7a}
+/* نوار پیشرفت */
+.bar i{background:linear-gradient(270deg,#528abe,#2f5a81)}
+body.dark .bar i{background:linear-gradient(270deg,#eae6db,#528abe)}
+/* جدول */
+th{background:var(--s2)}
+.sc{background:var(--s2)}
+.composer{background:transparent;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}

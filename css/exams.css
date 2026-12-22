@@ -1,0 +1,20 @@
+/* سازنده آزمون */
+.xq{border:1px solid var(--ln);border-radius:14px;padding:10px;margin-bottom:10px;background:var(--s2)}
+.xq-h{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.xq-h select{border:1px solid var(--ln);background:var(--s);border-radius:10px;padding:6px 8px;flex:1}
+.xq .f-in{background:var(--s)}
+.xopts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.xopts label{display:flex;align-items:center;gap:6px}.xopts label span{font-weight:700;color:var(--mu)}
+/* پیش‌نمایش برگه امتحانی */
+.xp-scroll{overflow:auto;border-radius:12px;background:var(--s2);padding:8px;max-height:60dvh}
+/* بانک سؤال */
+.xp-o2{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;margin-top:6px;color:var(--mu);font-size:13px}
+.xp-o2 .ok{color:var(--g);font-weight:700}
+/* پخش‌کننده آزمون آنلاین */
+.player{position:fixed;inset:0;z-index:90;background:var(--bg);overflow:auto}
+.pl-in{max-width:720px;margin:auto;padding:0 14px 40px}
+.pl-h{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;align-items:center;gap:10px;padding:12px 0}
+.pl-t{font-weight:800;font-variant-numeric:tabular-nums;padding:4px 12px;border-radius:12px;background:var(--ac);color:var(--onac)}
+.pl-t.low{background:var(--r);color:var(--L)}
+.opt{display:flex;gap:8px;align-items:center;padding:10px;border:1px solid var(--ln);border-radius:12px;margin-top:8px;cursor:pointer}
+.opt.ok{border-color:var(--g);background:rgba(30,158,88,.12)}.opt.bad{border-color:var(--r);background:rgba(214,66,58,.1)}

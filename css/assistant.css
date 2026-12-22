@@ -1,0 +1,10 @@
+.chat{display:flex;flex-direction:column;gap:10px;min-height:50dvh;padding-bottom:10px}
+.msg{max-width:88%;padding:10px 13px;border-radius:16px;white-space:pre-line}
+.msg.bot{background:var(--s);border:1px solid var(--ln);align-self:flex-start;border-start-start-radius:4px}
+.msg.me{background:var(--ac);color:var(--onac);align-self:flex-end;border-start-end-radius:4px}
+.msg .btn{margin-top:8px;margin-inline-end:6px}
+.composer{position:sticky;bottom:78px;display:flex;gap:8px;background:var(--bg);padding:8px 0}
+.composer input{flex:1;border:1px solid var(--ln);background:var(--s);border-radius:14px;padding:10px 12px;outline:0}
+.composer .ic.rec{background:var(--r);color:var(--L)}
+.suggest{display:flex;gap:8px;overflow:auto}
+@media(min-width:900px){.composer{bottom:0}}

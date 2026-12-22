@@ -1,0 +1,84 @@
+/* v35 — ناوبری موبایل‌محور */
+@media(min-width:900px){.nav{grid-template-columns:none}}
+
+/* مسیر نان */
+.crumb{display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin:0 0 8px;padding:2px 0 6px;font-size:12px;color:var(--mu)}
+.crumb[hidden]{display:none}
+.crumb a{color:var(--mu);padding:6px 4px;cursor:pointer;text-decoration:none}
+.crumb a:active{color:var(--tx)}
+.crumb .cur{color:var(--tx);font-weight:800;padding:6px 4px}
+.crumb .sep{font-style:normal;opacity:.5}
+
+/* دفتر نمرات: سه دکمه */
+.tools:not(.two){grid-template-columns:repeat(3,1fr)}
+.tools:not(.two) .btn#g-add{grid-column:auto}
+.tools-hold{display:none}
+.nv-grp{font-size:12px;color:var(--mu);margin:14px 4px 6px;font-weight:700}
+.nv-grp:first-child{margin-top:2px}
+
+/* همهٔ امکانات */
+.sv-search{display:flex;align-items:center;gap:8px;background:var(--s);border:1px solid var(--ln);border-radius:16px;padding:0 12px;margin:8px 0 14px}
+.sv-search input{flex:1;border:0;background:none;padding:13px 0;font:inherit;color:var(--tx);min-width:0}
+.sv-search input:focus{outline:0}
+.sv-search i,.sv-search svg{width:18px;height:18px;color:var(--mu)}
+.nv-cats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.nv-cat{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:14px;border-radius:18px;background:var(--s);border:1px solid var(--ln);text-align:right}
+.nv-cat .sv-ic{width:44px;height:44px;border-radius:14px}
+.nv-cat .sv-ic i,.nv-cat .sv-ic svg{width:22px;height:22px}
+.nv-cat b{font-size:14px;color:var(--tx)}
+.nv-cat small{color:var(--mu);font-size:12px}
+.nv-cat:active{transform:scale(.97)}
+.nv-back{display:inline-flex;align-items:center;gap:6px;color:var(--mu);font-size:13px;padding:6px 2px}
+.nv-back i,.nv-back svg{width:16px;height:16px}
+.drw .mi.all{margin:10px 0 2px;background:var(--s2);border:1px solid var(--ln);border-radius:14px}
+.nav-all,.nv-all{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;padding:12px;border-radius:14px;border:1px dashed var(--ln);color:var(--mu);font-size:13px}
+.nv-all i,.nv-all svg{width:16px;height:16px}
+.nav{grid-template-columns:repeat(5,1fr)}
+.nav button{font-size:10.5px}
+@media(min-width:900px){.nav{grid-template-columns:none}.nav button{font-size:14px}}
+
+/* نوار تب کلاس: فشرده تا همه در یک نگاه جا شوند */
+.seg.cls-seg{gap:5px;justify-content:space-between}
+.seg.cls-seg button[hidden]{display:none}
+.seg.cls-seg button{padding:8px 10px;font-size:12.5px;flex:0 0 auto}
+.seg.cls-seg button i,.seg.cls-seg button svg{display:none}
+.seg.cls-seg .seg-more{display:flex;align-items:center;gap:4px;padding:8px 12px;border-radius:20px;border:1px dashed var(--ln);color:var(--mu);font-size:12.5px;white-space:nowrap;background:none}
+.seg.cls-seg .seg-more i,.seg.cls-seg .seg-more svg{display:block;width:16px;height:16px}
+.seg.cls-seg{flex-wrap:wrap;overflow:visible;justify-content:flex-start;row-gap:6px}
+
+/* ═════ v36 — پنل خدمات: کاشی‌های نرم با آیکون خطی، دسته‌ها به‌صورت چیپ ═════
+   رنگ‌ها از پالت خود پروژه می‌آیند (سرمه‌ای/کرم، حالت روشن و تاریک)؛ فقط شکل و اندازه تغییر کرده است. */
+.sv-head h1{font-size:22px}
+.sv-chips{gap:10px;padding:2px 2px 14px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.sv-chips .chip{flex:none;padding:9px 18px;font-size:13.5px;box-shadow:var(--shs)}
+.sv-blk+.sv-blk{margin-top:24px;padding-top:22px;border-top:1px solid var(--ln)}
+body.pn-teacher .sv-sec{margin:0 0 16px;font-size:17px;font-weight:800}
+body.pn-teacher .sv-sec::before{display:none}
+.sv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 6px}
+body.pn-teacher .sv{gap:8px;font-size:12px;line-height:1.6;color:var(--tx);padding:0 2px}
+body.pn-teacher .sv .sv-ic{width:58px;height:58px;border-radius:19px;transition:transform .18s,box-shadow .18s}
+body.pn-teacher .sv .sv-ic i,body.pn-teacher .sv .sv-ic svg{width:24px;height:24px;stroke-width:1.5}
+/* حالت روشن: کاشی نرم با سایهٔ ملایم (مثل نمونه) */
+body.pn-teacher:not(.dark) .sv .sv-ic{background:linear-gradient(160deg,#FFFFFF 0%,#F4F0E8 100%);border:1px solid #E4DFD2;box-shadow:0 8px 20px rgba(0,36,71,.09),inset 0 1px 0 #fff}
+body.pn-teacher .sv:active .sv-ic{transform:scale(.94)}
+@media(min-width:600px){.sv-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+/* دسکتاپ: صفحه عریض‌تر و کاشی‌ها بزرگ‌تر */
+@media(min-width:900px){
+  .on-services .main{max-width:1120px;padding-inline:28px}
+  .sv-head h1{font-size:26px}
+  .sv-chips .chip{padding:10px 22px;font-size:14.5px}
+  body.pn-teacher .sv-sec{font-size:19px}
+  .sv-grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:26px 12px}
+  body.pn-teacher .sv{font-size:13.5px;gap:10px}
+  body.pn-teacher .sv .sv-ic{width:80px;height:80px;border-radius:26px}
+  body.pn-teacher .sv .sv-ic i,body.pn-teacher .sv .sv-ic svg{width:33px;height:33px;stroke-width:1.4}
+  body.pn-teacher .sv:hover .sv-ic{transform:translateY(-3px)}
+  body.pn-teacher:not(.dark) .sv:hover .sv-ic{box-shadow:0 14px 28px rgba(0,36,71,.14),inset 0 1px 0 #fff}
+}
+
+/* ═════ دکمهٔ ماه / خورشید ═════ */
+.theme-btn svg{animation:thm-pop .45s cubic-bezier(.22,.8,.3,1)}
+@keyframes thm-pop{from{transform:rotate(-80deg) scale(.5);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.theme-btn svg{animation:none}}
+.theme-fab{display:none;position:fixed;top:calc(14px + env(safe-area-inset-top));inset-inline-start:14px;z-index:30;background:rgba(245,242,235,.14);border-color:rgba(245,242,235,.28);color:#F5F2EB}
+#login:not([hidden])~.theme-fab{display:grid}

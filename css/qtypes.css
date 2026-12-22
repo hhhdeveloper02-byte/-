@@ -1,0 +1,11 @@
+/* انواع سؤال و تنظیم جای پاسخ */
+.mrow{display:grid;grid-template-columns:1fr 20px 1fr 32px;gap:6px;align-items:center;margin-top:6px}
+.mrow i,.mrow svg{width:16px;height:16px;color:var(--mu)}
+.qsp{margin-top:10px;border:1px dashed var(--ln);border-radius:14px;padding:10px;background:var(--s)}
+.qsp-r{display:flex;align-items:center;gap:10px;margin:6px 0}
+.qsp .step{display:inline-flex;align-items:center;gap:6px;background:var(--s2);border-radius:12px;padding:2px 6px}
+.qsp .step b{min-width:28px;text-align:center}
+.qsp .step .ic{width:28px;height:28px;font-size:18px;line-height:1}
+.qsp-pv{margin-top:8px;border:1px solid var(--ln);border-radius:8px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 12px,var(--ln) 12px,var(--ln) 13px);background-color:var(--bg)}
+.qsp-pv.box{background:var(--bg);border-style:dashed}
+.xq-h select{min-width:0}

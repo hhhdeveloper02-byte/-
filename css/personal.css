@@ -1,0 +1,105 @@
+/* بندهای ۲۵ و ۲۶ — سطح دسترسی پویا و داشبورد شخصی‌سازی‌شده (فقط با متغیرهای پالت چهاررنگ) */
+
+/* ═════ داشبورد: شبکه‌ی ویجت‌ها ═════ */
+.rx-stagger>.dz-grid{animation:none}
+.dz-grid{display:grid;grid-template-columns:1fr;gap:12px;align-items:start;margin-top:2px}
+@media(min-width:900px){.dz-grid{grid-template-columns:1fr 1fr}.dz-cell.sz-full{grid-column:1/-1}}
+.dz-cell{position:relative;min-width:0;animation:rx-up .5s var(--rx-ease) backwards;animation-delay:calc(var(--i,0)*55ms)}
+.dz-cell>.dz-body>.card{margin-bottom:0}
+.dz-cell>.dz-body>.rx-tools,.dz-cell>.dz-body>.rx-actions{margin:0}
+.dz-cell>.dz-body>.stats,.dz-cell>.dz-body>.kpis{margin-top:0}
+.dz-cell>.dz-body>.kpis{margin-bottom:0}
+.dz-cell>.dz-body>.stats+.kpis{margin-top:10px}
+
+/* دکمه‌ی شخصی‌سازی در سرصفحه */
+.dz-cust{position:absolute;inset-inline-end:14px;bottom:14px;z-index:1;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#eae6db;background:rgba(234,230,219,.14);border:1px solid rgba(234,230,219,.28);border-radius:20px;padding:5px 12px;transition:background .2s,transform .2s}
+.dz-cust svg{width:15px;height:15px}
+.dz-cust:hover{background:rgba(234,230,219,.26)}.dz-cust:active{transform:scale(.96)}
+.dz-dot{width:7px;height:7px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 2px rgba(234,230,219,.35)}
+@media(max-width:559px){.dz-cust{position:static;margin-inline-start:auto;align-self:flex-end}.hero:has(.dz-cust){flex-wrap:wrap}}
+
+/* نوار حالت شخصی‌سازی */
+.dz-bar{position:sticky;top:8px;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 12px;padding:12px 14px;border-radius:20px;background:var(--s);border:1px solid var(--rx-rim);box-shadow:var(--sh);animation:rx-up .35s var(--rx-ease) both}
+.dz-bar-t{display:flex;align-items:center;gap:10px;flex:1 1 220px;min-width:0}
+.dz-bar-t b{display:block;font-size:14px}.dz-bar-t small{display:block;color:var(--mu);font-size:11.5px;line-height:1.6}
+.dz-bar-ic{width:40px;height:40px;border-radius:14px;display:grid;place-items:center;flex:none;background:var(--g-dark);color:#eae6db;box-shadow:var(--shs)}
+.dz-bar-ic svg{width:20px;height:20px}
+.dz-presets{display:flex;gap:6px;flex-wrap:wrap}
+.dz-presets .chip{display:inline-flex;align-items:center;gap:5px}.dz-presets .chip svg{width:14px;height:14px}
+.dz-bar-a{display:flex;gap:8px;margin-inline-start:auto}
+@media(max-width:559px){.dz-bar-a{width:100%}.dz-bar-a .btn{flex:1;justify-content:center}}
+
+/* حالت ویرایش: قاب خط‌چین، نوار دستگیره، نشانگر رها کردن */
+.dz-grid.edit .dz-cell{border-radius:22px;outline:2px dashed var(--rx-rim);outline-offset:3px;background:var(--bg);transition:outline-color .2s,transform .2s,opacity .2s}
+.dz-grid.edit .dz-cell:hover{outline-color:var(--rose-d)}
+.dz-grid.edit .dz-body{pointer-events:none;opacity:.72;max-height:260px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent);user-select:none}
+.dz-cell.drag{opacity:.45;transform:scale(.97)}
+.dz-cell.over{outline:2px solid var(--ac);outline-offset:3px}
+.dz-cell.over:before{content:"";position:absolute;inset-inline:14px;top:-9px;height:4px;border-radius:4px;background:var(--ac);z-index:3}
+.dz-head{display:flex;align-items:center;gap:8px;padding:8px 10px;margin-bottom:6px;border-radius:16px;background:var(--s);border:1px solid var(--ln);cursor:grab;position:relative;z-index:2}
+.dz-head:active{cursor:grabbing}
+.dz-head>b{display:flex;align-items:center;gap:6px;font-size:13px;min-width:0;flex:1}
+.dz-head>b svg{width:16px;height:16px;flex:none;color:var(--rose-d)}
+.dz-grip{display:grid;place-items:center;color:var(--mu)}.dz-grip svg{width:18px;height:18px}
+.dz-ctl{display:flex;gap:4px;flex:none}
+.dz-ctl button{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--s2);color:var(--tx);transition:background .15s,transform .15s}
+.dz-ctl button svg{width:16px;height:16px}
+.dz-ctl button:hover:not(:disabled){background:var(--ac);color:var(--onac)}
+.dz-ctl button:active:not(:disabled){transform:scale(.9)}
+.dz-ctl button:disabled{opacity:.35;cursor:default}
+.dz-ctl button.x:hover:not(:disabled){background:var(--r);color:var(--L)}
+@media(max-width:899px){.dz-ctl button[title="نیم‌ردیف"],.dz-ctl button[title="تمام‌ردیف"]{display:none}}
+.dz-ctl button:focus-visible,.dz-cust:focus-visible,.ac-step:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+
+/* سینی بخش‌های پنهان */
+.dz-tray{margin-top:14px;padding:14px;border-radius:20px;border:2px dashed var(--rx-rim);background:var(--s)}
+.dz-tray h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14px}
+.dz-tray h3 svg{width:18px;height:18px}.dz-tray h3 .badge{margin-inline-start:auto}
+.dz-tray-l{display:flex;flex-wrap:wrap;gap:8px}
+.dz-tray-l .chip{display:inline-flex;align-items:center;gap:5px;animation:rx-up .3s var(--rx-ease) both}.dz-tray-l .chip svg{width:14px;height:14px}
+.dz-tray .mu{margin:0}
+
+/* ═════ سطح دسترسی ═════ */
+.ac-prev{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:0 0 12px;padding:10px 14px;border-radius:18px;background:var(--rose-soft);border:1px solid var(--rx-rim);font-size:13px}
+.ac-prev svg{width:18px;height:18px;flex:none}.ac-prev span{flex:1 1 220px}
+.ac-prev .btn{padding:6px 12px;font-size:12px}
+.ac-ladder-c h3{display:flex;align-items:center;gap:8px}
+.ac-ladder{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ac-ladder:before{content:"";position:absolute;inset-inline:16.6%;top:27px;height:3px;border-radius:3px;background:var(--ln);z-index:0}
+.ac-step{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;padding:6px 4px 8px;border-radius:18px;transition:background .2s,transform .2s}
+.ac-step:hover{background:var(--rose-soft)}.ac-step:active{transform:scale(.97)}
+.ac-node{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--s2);color:var(--mu);border:3px solid var(--bg);box-shadow:var(--shs);margin-bottom:6px;transition:background .25s,color .25s,transform .25s}
+.ac-node svg{width:22px;height:22px}
+.ac-step.reach .ac-node{background:var(--g-dark);color:#eae6db}
+.ac-step.on .ac-node{transform:scale(1.12);box-shadow:0 0 0 4px var(--rose-soft),var(--shs)}
+.ac-step b{font-size:13px}.ac-step small{font-size:11px;color:var(--mu);line-height:1.5;max-width:130px}
+.ac-cnt{font-style:normal;font-size:11px;font-weight:700;color:var(--rose-d);margin-top:2px}
+.ac-me{display:inline-flex;align-items:center;gap:4px;margin-top:4px;font-size:11px;font-weight:700;padding:1px 9px;border-radius:20px;background:var(--ac);color:var(--onac)}
+.ac-me svg{width:12px;height:12px}.ac-me.pv{background:var(--rose-soft);color:var(--tx);border:1px solid var(--rx-rim)}
+
+.ac-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:14px}
+@media(min-width:700px){.ac-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.ac-grid{grid-template-columns:repeat(3,1fr)}}
+.ac-feat{position:relative;overflow:hidden;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;padding:13px;border-radius:20px;background:var(--s);border:1px solid var(--rx-rim);box-shadow:var(--shs);transition:transform .25s var(--rx-ease),box-shadow .25s}
+.ac-feat:after{content:"";position:absolute;inset-inline-start:-26px;bottom:-34px;width:90px;height:90px;border-radius:50%;background:var(--rose-soft);opacity:.7;pointer-events:none}
+@media(hover:hover){.ac-feat:hover{transform:translateY(-2px);box-shadow:var(--sh)}}
+.ac-fic{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:var(--g-dark);color:#eae6db;box-shadow:var(--shs);position:relative;z-index:1}
+.ac-fic svg{width:21px;height:21px}
+.ac-ftx{position:relative;z-index:1;min-width:0}.ac-ftx b{display:block;font-size:13.5px}.ac-ftx small{display:block;color:var(--mu);font-size:11px;line-height:1.5}
+.ac-pill{grid-column:1/-1;justify-self:start;position:relative;z-index:1;display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;padding:2px 10px;border-radius:20px;background:var(--s2);color:var(--mu)}
+.ac-pill svg{width:13px;height:13px}.ac-pill.ok{background:var(--rose-soft);color:var(--tx)}
+.ac-feat .btn{grid-column:1/-1;position:relative;z-index:1;justify-content:center;padding:7px 12px;font-size:12px}
+.ac-feat .btn:disabled{opacity:.5;cursor:default}
+.ac-feat.lock{border-style:dashed}
+.ac-feat.lock .ac-fic{background:var(--s2);color:var(--mu);box-shadow:none}
+.ac-feat.lock .ac-ftx{opacity:.8}
+.ac-feat.focus{outline:2px solid var(--ac);outline-offset:3px;animation:ac-pulse 1.4s var(--rx-ease) 2}
+@keyframes ac-pulse{50%{box-shadow:0 0 0 7px var(--rose-soft)}}
+
+/* نوار پیش‌نمایش روی همه‌ی صفحه‌ها */
+.ac-strip{position:fixed;z-index:70;bottom:calc(96px + env(safe-area-inset-bottom,0px));inset-inline:0;margin-inline:auto;width:max-content;max-width:calc(100% - 24px);display:flex;align-items:center;gap:8px;padding:6px 8px 6px 14px;border-radius:20px;background:var(--ac);color:var(--onac);font-size:12px;box-shadow:var(--sh);animation:rx-up .3s var(--rx-ease) both}
+.ac-strip svg{width:15px;height:15px}
+.ac-strip button{background:rgba(234,230,219,.2);color:inherit;border-radius:14px;padding:2px 12px;font-weight:700;font-size:12px}
+body.dark .ac-strip button{background:rgba(0,43,85,.18)}
+
+@media(prefers-reduced-motion:reduce){.dz-cell,.dz-bar,.dz-tray-l .chip,.ac-feat.focus,.ac-strip{animation:none!important}}

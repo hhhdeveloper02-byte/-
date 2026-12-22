@@ -1,0 +1,247 @@
+/* Mentora teacher panel — refreshed dark palette
+   Keeps the light theme untouched. Cream accents are removed from dark mode. */
+body.pn-teacher.dark{
+  --bg:#1A222C;
+  --s:#263341;
+  --s2:#35475A;
+  --tx:#FFFFFF;
+  --mu:#D3DAE1;
+  --ln:rgba(235,240,245,.30);
+  --ac:#7F96AD;
+  --onac:#FFFFFF;
+  --rose:#7F96AD;
+  --rose-soft:rgba(127,150,173,.22);
+  --g:#FFFFFF;
+  --y:#D3DAE1;
+  --r:#B4C4D4;
+  --h1:#35475A;
+  --h2:#263341;
+  --rim:linear-gradient(135deg,rgba(255,255,255,.18),rgba(235,240,245,.30) 40%,rgba(255,255,255,.04) 65%,rgba(127,150,173,.35));
+  --g-dark:linear-gradient(225deg,#7F96AD,#35475A);
+  --g-hero:linear-gradient(225deg,#263341,#35475A);
+  --g-rose:linear-gradient(225deg,#7F96AD,#35475A 60%,#263341);
+  --tn-tx:#D3DAE1;
+  --zr:#B4C4D4;
+  --zr-bg:rgba(235,240,245,.14);
+  --rx-rim:rgba(235,240,245,.30);
+  --sh:0 10px 24px rgba(0,0,0,.22);
+  --shs:0 4px 10px rgba(0,0,0,.20);
+  color:#FFFFFF;
+  background:#1A222C;
+}
+body.pn-teacher.dark,
+body.pn-teacher.dark .main,
+body.pn-teacher.dark .content,
+body.pn-teacher.dark .page,
+body.pn-teacher.dark .app{color:#FFFFFF}
+body.pn-teacher.dark{background:radial-gradient(75% 42% at 12% 0%,rgba(127,150,173,.18),transparent 72%),radial-gradient(80% 45% at 100% 100%,rgba(53,71,90,.22),transparent 72%),#1A222C}
+
+/* Main surfaces and cards: clear separation from the page background */
+body.pn-teacher.dark .card,
+body.pn-teacher.dark .dc-it,
+body.pn-teacher.dark .cls-card,
+body.pn-teacher.dark .tbl,
+body.pn-teacher.dark .login-box,
+body.pn-teacher.dark .rx-modal,
+body.pn-teacher.dark .dlg,
+body.pn-teacher.dark .rx-search,
+body.pn-teacher.dark .rx-menu,
+body.pn-teacher.dark .rx-toast,
+body.pn-teacher.dark .sheet,
+body.pn-teacher.dark .drw{
+  background:#263341;
+  color:#FFFFFF;
+  border-color:rgba(235,240,245,.28);
+}
+body.pn-teacher.dark .hero,
+body.pn-teacher.dark .stat,
+body.pn-teacher.dark .stats .stat:not(.dk),
+body.pn-teacher.dark .stat.dk,
+body.pn-teacher.dark .kg .stat,
+body.pn-teacher.dark .kg .stat:nth-child(n){
+  background:linear-gradient(145deg,#35475A,#263341);
+  color:#FFFFFF;
+  border-color:rgba(235,240,245,.28);
+}
+body.pn-teacher.dark .hero{background:linear-gradient(135deg,#35475A,#263341);color:#FFFFFF}
+body.pn-teacher.dark .hero-ic,
+body.pn-teacher.dark .h-ic{background:rgba(235,240,245,.16);border-color:rgba(235,240,245,.32)}
+body.pn-teacher.dark .hero:after{background:#B4C4D4;opacity:.22}
+
+/* Controls, inputs and selected states */
+body.pn-teacher.dark .btn:not(.o):not(.d),
+body.pn-teacher.dark .chip.on,
+body.pn-teacher.dark .seg button.on,
+body.pn-teacher.dark .nav button.on,
+body.pn-teacher.dark .drw button.mi.on,
+body.pn-teacher.dark .role.on{
+  background:linear-gradient(135deg,#7F96AD,#35475A);
+  color:#FFFFFF;
+  border-color:rgba(235,240,245,.45);
+  box-shadow:0 4px 12px rgba(0,0,0,.16);
+}
+body.pn-teacher.dark .btn.o,
+body.pn-teacher.dark .chip,
+body.pn-teacher.dark .seg button,
+body.pn-teacher.dark .ic,
+body.pn-teacher.dark .search,
+body.pn-teacher.dark .field input,
+body.pn-teacher.dark .field select,
+body.pn-teacher.dark .f-in,
+body.pn-teacher.dark .rx-field input,
+body.pn-teacher.dark .rx-field select,
+body.pn-teacher.dark .rx-f-search,
+body.pn-teacher.dark .role{
+  background:#35475A;
+  color:#FFFFFF;
+  border-color:rgba(235,240,245,.35);
+}
+body.pn-teacher.dark input::placeholder,
+body.pn-teacher.dark textarea::placeholder,
+body.pn-teacher.dark select:invalid{color:#D3DAE1;opacity:.85}
+body.pn-teacher.dark .nav,
+body.pn-teacher.dark .nav .brand,
+body.pn-teacher.dark .drw-u{background:#263341;color:#FFFFFF;border-color:rgba(235,240,245,.30)}
+body.pn-teacher.dark .nav button.on i,
+body.pn-teacher.dark .nav button.on svg{background:#7F96AD;color:#FFFFFF;box-shadow:none}
+
+/* Icons: blue surfaces, white/ice-blue glyphs — no cream tiles */
+body.pn-teacher.dark .it,
+body.pn-teacher.dark .sv-ic,
+body.pn-teacher.dark .rx-tool-ic,
+body.pn-teacher.dark .fc-drop-ic,
+body.pn-teacher.dark .fc-bigic{
+  background:#35475A;
+  color:#FFFFFF;
+  border:1px solid rgba(235,240,245,.30);
+  box-shadow:0 3px 9px rgba(0,0,0,.16);
+}
+body.pn-teacher.dark .it i,
+body.pn-teacher.dark .it svg,
+body.pn-teacher.dark .sv-ic i,
+body.pn-teacher.dark .sv-ic svg,
+body.pn-teacher.dark .rx-tool-ic i,
+body.pn-teacher.dark .rx-tool-ic svg,
+body.pn-teacher.dark .h-ic,
+body.pn-teacher.dark .h-ic i,
+body.pn-teacher.dark .h-ic svg,
+body.pn-teacher.dark .card h3>i,
+body.pn-teacher.dark .card h3>svg,
+body.pn-teacher.dark .sec h2>i,
+body.pn-teacher.dark .sec h2>svg,
+body.pn-teacher.dark .sv-sec>i,
+body.pn-teacher.dark .sv-sec>svg,
+body.pn-teacher.dark .dc-empty i,
+body.pn-teacher.dark .dc-empty svg,
+body.pn-teacher.dark .dc-drop i,
+body.pn-teacher.dark .dc-drop svg,
+body.pn-teacher.dark .row>i,
+body.pn-teacher.dark .row>svg{color:#FFFFFF;stroke:#FFFFFF;filter:none}
+body.pn-teacher.dark .sec h2::before,
+body.pn-teacher.dark .sv-sec::before{background:linear-gradient(#B4C4D4,#7F96AD)}
+
+/* Typography, separators, tables and badges */
+body.pn-teacher.dark h1,
+body.pn-teacher.dark h2,
+body.pn-teacher.dark h3,
+body.pn-teacher.dark h4,
+body.pn-teacher.dark strong,
+body.pn-teacher.dark b,
+body.pn-teacher.dark label,
+body.pn-teacher.dark .row,
+body.pn-teacher.dark .tbl th,
+body.pn-teacher.dark .tbl td{color:#FFFFFF}
+body.pn-teacher.dark p,
+body.pn-teacher.dark small,
+body.pn-teacher.dark .muted,
+body.pn-teacher.dark .sub,
+body.pn-teacher.dark .hint,
+body.pn-teacher.dark .drw-u small{color:#D3DAE1}
+body.pn-teacher.dark .row,
+body.pn-teacher.dark th,
+body.pn-teacher.dark td,
+body.pn-teacher.dark .tbl th,
+body.pn-teacher.dark .tbl td{border-color:rgba(235,240,245,.22)}
+body.pn-teacher.dark th,
+body.pn-teacher.dark .sc{background:#35475A;color:#FFFFFF}
+body.pn-teacher.dark .badge{background:#35475A;color:#FFFFFF;border:1px solid rgba(235,240,245,.22)}
+body.pn-teacher.dark .badge.g,
+body.pn-teacher.dark .t-g{background:rgba(91,190,137,.18);color:#9BE0B7}
+body.pn-teacher.dark .badge.y,
+body.pn-teacher.dark .t-y{background:rgba(238,196,91,.16);color:#F2D58B}
+body.pn-teacher.dark .badge.r,
+body.pn-teacher.dark .t-r{background:rgba(235,113,113,.17);color:#FFB0AA}
+body.pn-teacher.dark .bar,
+body.pn-teacher.dark .progress{background:rgba(211,218,225,.18)}
+body.pn-teacher.dark .bar i,
+body.pn-teacher.dark .progress i{background:linear-gradient(90deg,#7F96AD,#B4C4D4);box-shadow:none}
+
+/* Dialogs, menus, overlays and React widgets */
+body.pn-teacher.dark .rx-modal,
+body.pn-teacher.dark .dlg{box-shadow:0 18px 44px rgba(0,0,0,.34)}
+body.pn-teacher.dark .rx-route,
+body.pn-teacher.dark .rx-t-bar{background:linear-gradient(90deg,#7F96AD,#B4C4D4)}
+body.pn-teacher.dark .rx-t-ic{background:#35475A;color:#FFFFFF}
+body.pn-teacher.dark .rx-t-act{color:#B4C4D4}
+body.pn-teacher.dark .rx-th.on svg{color:#B4C4D4;stroke:#B4C4D4}
+body.pn-teacher.dark .rx-tbl tbody tr:hover td,
+body.pn-teacher.dark .rx-srow:hover{background:rgba(235,240,245,.10)}
+body.pn-teacher.dark .rx-search mark{background:rgba(235,240,245,.28);color:#FFFFFF}
+body.pn-teacher.dark .drw-bg,
+body.pn-teacher.dark .dlg-bg,
+body.pn-teacher.dark .rx-bg{background:rgba(6,9,13,.62)}
+body.pn-teacher.dark .rx-tip{background:#35475A;color:#FFFFFF}
+body.pn-teacher.dark .rx-menu{background:#263341}
+body.pn-teacher.dark .rx-toast{background:#263341;color:#FFFFFF}
+body.pn-teacher.dark .rx-toast.success .rx-t-ic{background:#7F96AD;color:#FFFFFF}
+body.pn-teacher.dark .rx-t-act:hover{color:#FFFFFF}
+
+/* دارک مود: جابه‌جایی رنگ‌ها — هرجا در لایت سرمه‌ای است اینجا کرم و برعکس */
+body.pn-teacher.dark{--ac:#F5F2EB;--onac:#1A222C}
+body.pn-teacher.dark .btn:not(.o):not(.d),
+body.pn-teacher.dark .chip.on,
+body.pn-teacher.dark .seg button.on,
+body.pn-teacher.dark .nav button.on,
+body.pn-teacher.dark .drw button.mi.on,
+body.pn-teacher.dark .role.on{
+  background:linear-gradient(225deg,#F5F2EB,#E4DFD2);
+  color:#1A222C;
+  border-color:transparent;
+  box-shadow:0 4px 14px rgba(0,0,0,.22);
+}
+body.pn-teacher.dark .btn:not(.o):not(.d) *,
+body.pn-teacher.dark .chip.on *,
+body.pn-teacher.dark .seg button.on *,
+body.pn-teacher.dark .nav button.on *,
+body.pn-teacher.dark .drw button.mi.on *,
+body.pn-teacher.dark .role.on *{color:#1A222C;stroke:#1A222C}
+body.pn-teacher.dark .nav button.on i,
+body.pn-teacher.dark .nav button.on svg{background:transparent;box-shadow:none}
+body.pn-teacher.dark .it,
+body.pn-teacher.dark .sv-ic,
+body.pn-teacher.dark .rx-tool-ic,
+body.pn-teacher.dark .fc-drop-ic,
+body.pn-teacher.dark .fc-bigic{
+  background:linear-gradient(145deg,#FAF9F5,#F5F2EB 45%,#E8E3D7);
+  color:#1A222C;
+  border-color:transparent;
+}
+body.pn-teacher.dark .it i,
+body.pn-teacher.dark .it svg,
+body.pn-teacher.dark .sv-ic i,
+body.pn-teacher.dark .sv-ic svg,
+body.pn-teacher.dark .rx-tool-ic i,
+body.pn-teacher.dark .rx-tool-ic svg,
+body.pn-teacher.dark .fc-drop-ic i,
+body.pn-teacher.dark .fc-drop-ic svg,
+body.pn-teacher.dark .fc-bigic i,
+body.pn-teacher.dark .fc-bigic svg{color:#1A222C;stroke:#1A222C}
+
+/* هماهنگی دکمه‌ها (نمره و آزمون و بقیه): دکمه اصلی دارک = کرم، مثل تب فعال */
+body.pn-teacher.dark{--coral-g:linear-gradient(225deg,#7F96AD,#5F768D)}
+body.pn-teacher.dark .tools:not(.two) .btn#g-add{
+  background:linear-gradient(225deg,#F5F2EB,#E4DFD2);
+  border-color:transparent;
+  color:#1A222C;
+}
+body.pn-teacher.dark .tools:not(.two) .btn#g-add *{color:#1A222C;stroke:#1A222C}

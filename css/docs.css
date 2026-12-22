@@ -1,0 +1,30 @@
+.card h3,.sec h2,.sv-sec,.sv-head h1,.chead h1{display:flex;align-items:center;gap:8px}
+.h-ic,.card h3>i,.sec h2>i,.sv-sec>i{width:18px;height:18px;flex:none;color:var(--rose-d);stroke-width:2}
+.sv-sec>i{width:20px;height:20px}
+.chip i,.chip svg{width:14px;height:14px;vertical-align:-2px;margin-inline-end:4px}
+.chip{display:inline-flex;align-items:center}
+.sec{gap:10px}
+/* مدارک */
+.dc-s{margin:0}
+.dc-row2{display:flex;gap:8px;align-items:center;margin-top:4px}.dc-row2 select{flex:1}
+.dc-it{display:flex;align-items:center;gap:10px;background:var(--s);border:1px solid var(--ln);border-radius:var(--rad);padding:12px;margin-bottom:10px;box-shadow:var(--sh)}
+.dc-m{flex:1;min-width:0}.dc-m b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dc-m small{display:block;color:var(--mu);font-size:11px}
+.dc-fn{direction:ltr;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dc-a{display:flex;gap:6px;flex:none;flex-wrap:wrap;justify-content:flex-end;max-width:84px}
+.dc-x{color:var(--r)}
+.dc-empty{text-align:center;color:var(--mu);padding:34px 0}.dc-empty i{width:44px;height:44px;stroke-width:1.4;color:var(--rose-d)}
+.dc-drop{display:flex;flex-direction:column;align-items:center;gap:4px;border:2px dashed var(--rose-d);border-radius:20px;padding:22px 12px;text-align:center;cursor:pointer;background:var(--rose-soft);margin-bottom:12px}
+.dc-drop i{width:32px;height:32px;color:var(--rose-d)}.dc-drop small{color:var(--mu);font-size:11px}
+.dc-pf{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.dc-pf .f-in{margin-bottom:2px}
+/* حذف درخواست و پیام */
+.rq-x{color:var(--r)}
+.card h3 .rq-clr{margin-inline-start:auto;padding:5px 10px;font-size:11px}
+.chat-tools{display:flex;justify-content:flex-end;margin-bottom:8px}.chat-tools .btn{padding:5px 11px;font-size:11px}
+.msg{position:relative}
+.msg-x{display:inline-grid;place-items:center;position:absolute;inset-inline-start:-8px;top:-8px;width:26px;height:26px;border-radius:50%;background:var(--s);color:var(--r);border:1px solid var(--ln);box-shadow:var(--sh)}
+.msg-x i,.msg-x svg{width:13px;height:13px}
+/* زنگ اعلان هدر */
+#bellBtn{position:relative}
+.bell-n{position:absolute;top:-5px;inset-inline-end:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--rose-d);color:#fff;font-size:10px;font-style:normal;display:grid;place-items:center;padding:0 4px;line-height:1}

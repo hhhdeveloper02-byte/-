@@ -1,0 +1,244 @@
+/* پنل دبیر — پالت «مرجانی و سرمه‌ای»
+   این فایل خودکار از قواعد رنگی بقیه‌ی CSSها ساخته شده و فقط وقتی body.pn-teacher باشد اعمال می‌شود؛ پنل‌های دیگر دست‌نخورده‌اند.
+   بخش «تنظیم دستی» آخر فایل است. */
+
+/* ── base */
+body.pn-teacher{--L:#F5F2EB;--D:#002447;--M:#003d74;--G:#003262;--bg:#F5F2EB;--s:#F7F6F1;--s2:#EFEBE2;--tx:#002447;--mu:#003f7b;--ln:#E4DFD1;--ac:#002447;--onac:#F5F2EB;--rose:#A8A08B;--rose-soft:rgba(0,61,116,.22);--rose-d:#003d74;--g:#002447;--y:#003262;--r:#003d74;--h1:#002447;--h2:#003262;--login-bg:#002447;--sh:0 1px 2px rgba(0,36,71,.08)}
+body.pn-teacher.dark{--bg:#002447;--s:#002A53;--s2:#003160;--tx:#F8F6F2;--mu:#CAC3B2;--ln:#00386B;--ac:#F5F2EB;--onac:#002447;--rose:#2D5880;--rose-soft:rgba(0,61,116,.25);--g:#F5F2EB;--y:#CAC3B2;--r:#003d74;--h1:#003262;--h2:#003160}
+
+/* ── palettes */
+body.pn-teacher .opt.ok{background:rgba(0,61,116,.14)}
+body.pn-teacher .drw-bg{background:rgba(0,36,71,.55)}
+body.pn-teacher .sheet{background:rgba(0,36,71,.55)}
+
+/* ── skin */
+body.pn-teacher{--bg:#F8F6F1;--s:#FFFFFF;--s2:#F7F4EE;--ln:#ECE7DC;--mu:#003f7b;--tx:#002447;--rim:linear-gradient(135deg,rgba(255,255,255,.95),rgba(0,61,116,.38) 32%,rgba(255,255,255,.12) 55%,rgba(0,61,116,.55));--g-dark:linear-gradient(225deg,#003262,#002447);--g-hero:linear-gradient(225deg,#002447,#003262);--g-rose:linear-gradient(225deg,#0d508a,#003d74 55%,#003568);--sh:0 10px 24px rgba(0,36,71,.10);--shs:0 4px 10px rgba(0,36,71,.15)}
+body.pn-teacher.dark{--bg:#002447;--s:#002A50;--s2:#003160;--ln:#00386B;--mu:#CAC3B2;--tx:#F8F6F2;--rim:linear-gradient(135deg,rgba(255,255,255,.28),rgba(0,61,116,.45) 40%,rgba(255,255,255,.05) 60%,rgba(0,61,116,.6));--g-dark:linear-gradient(225deg,#003160,#002447);--g-hero:linear-gradient(225deg,#002447,#003262)}
+body.pn-teacher{background:radial-gradient(70% 38% at 12% 0%,rgba(255,255,255,.65),transparent 70%),
+  radial-gradient(85% 45% at 100% 100%,rgba(0,61,116,.30),transparent 72%),
+  var(--bg)}
+body.pn-teacher.dark{background:radial-gradient(70% 38% at 12% 0%,rgba(0,61,116,.16),transparent 70%),
+  radial-gradient(85% 45% at 100% 100%,rgba(0,61,116,.20),transparent 72%),
+  var(--bg)}
+body.pn-teacher.dark .card,body.pn-teacher.dark .dc-it,body.pn-teacher.dark .cls-card,body.pn-teacher.dark .tbl{border-color:rgba(0,61,116,.35);background:linear-gradient(160deg,#002e5a,#00284b)}
+body.pn-teacher .sec h2::before,body.pn-teacher .sv-sec::before{background:linear-gradient(#003d74,#003262)}
+body.pn-teacher.dark .ic,body.pn-teacher.dark .search{border-color:rgba(0,61,116,.3)}
+body.pn-teacher .hdr .avatar{background:linear-gradient(225deg,#003d74,#003262);color:#F8F6F2}
+body.pn-teacher .avatar{background:linear-gradient(225deg,#003d74,#003262);color:#F8F6F2}
+body.pn-teacher .btn{color:#F8F6F2}
+body.pn-teacher.dark .btn{background:linear-gradient(225deg,#F5F2EB,#E4DFD2);color:#002447}
+body.pn-teacher.dark .btn.o{border-color:#00386B}
+body.pn-teacher.dark .chip,body.pn-teacher.dark .seg button{border-color:rgba(0,61,116,.3)}
+body.pn-teacher .chip.on,body.pn-teacher .seg button.on{color:#F8F6F2}
+body.pn-teacher.dark .chip.on,body.pn-teacher.dark .seg button.on{background:linear-gradient(225deg,#F5F2EB,#E4DFD2);color:#002447}
+body.pn-teacher .hero{color:#F8F6F2}
+body.pn-teacher .hero:after{background:#003d74}
+body.pn-teacher .hero-ic{background:rgba(248,246,242,.14);border:1px solid rgba(248,246,242,.22)}
+body.pn-teacher .stat.dk,body.pn-teacher .kg .stat:nth-child(4n+2),body.pn-teacher .kg .stat:nth-child(4n+3){background:linear-gradient(225deg,#003160,#002447);color:#F8F6F2}
+body.pn-teacher.dark .it{background:#003160;color:#F8F6F2;border-color:#00386B}
+body.pn-teacher.dark .sv-ic{background:#002A53;border-color:rgba(0,61,116,.3)}
+body.pn-teacher .sv-ic i,body.pn-teacher .sv-ic svg{color:#003f7b}
+body.pn-teacher.dark .sv-ic i,body.pn-teacher.dark .sv-ic svg{color:#F8F6F2}
+body.pn-teacher .badge{background:#EAE5DA;color:#002447}
+body.pn-teacher.dark .badge{background:#00386B;color:#F8F6F2}
+body.pn-teacher .badge.g,body.pn-teacher .t-g{background:#002447;color:#F8F6F2}
+body.pn-teacher.dark .badge.g,body.pn-teacher.dark .t-g{background:#F5F2EB;color:#002447}
+body.pn-teacher .badge.y,body.pn-teacher .t-y{box-shadow:inset 0 0 0 1px #003d74}
+body.pn-teacher .badge.r,body.pn-teacher .t-r{background:#003d74}
+body.pn-teacher.dark .field input,body.pn-teacher.dark .field select,body.pn-teacher.dark .f-in{background:#003160;border-color:#00386B}
+body.pn-teacher .msg.me{color:#F8F6F2}
+body.pn-teacher.dark .msg.me{background:linear-gradient(225deg,#003d74,#003262)}
+@media(max-width:899px){
+body.pn-teacher .nav{box-shadow:0 10px 28px rgba(0,36,71,.18)}
+body.pn-teacher.dark .nav{border-color:rgba(0,61,116,.4);background:#002A50}
+body.pn-teacher .nav button.on i,body.pn-teacher .nav button.on svg{color:#F8F6F2}
+body.pn-teacher.dark .nav button.on i,body.pn-teacher.dark .nav button.on svg{background:linear-gradient(225deg,#003d74,#003262)}
+}
+@media(min-width:900px){
+body.pn-teacher.dark .nav button.on{background:linear-gradient(225deg,#003d74,#003262)}
+}
+body.pn-teacher .nav .brand b,body.pn-teacher .logo{color:#F8F6F2}
+body.pn-teacher .drw-u{color:#F8F6F2}
+body.pn-teacher .drw-u small{color:rgba(248,246,242,.75)}
+body.pn-teacher .login{background:radial-gradient(80% 45% at 15% 0%,rgba(255,255,255,.7),transparent 70%),radial-gradient(90% 50% at 100% 100%,rgba(0,61,116,.38),transparent 72%),#F5F2EB}
+body.pn-teacher.dark .login{background:radial-gradient(80% 45% at 15% 0%,rgba(0,61,116,.2),transparent 70%),#002447}
+body.pn-teacher .role.on{background:#EFEBE1;border-color:#003d74}
+body.pn-teacher.dark .role.on{background:#1c4a75}
+body.pn-teacher .bar i{background:linear-gradient(270deg,#003d74,#003262)}
+body.pn-teacher.dark .bar i{background:linear-gradient(270deg,#F5F2EB,#003d74)}
+
+/* ── tones */
+body.pn-teacher{--tn-bg:rgba(0,61,116,.14);--tn-tx:#003568}
+body.pn-teacher.dark{--tn-tx:#CAC3B2}
+body.pn-teacher .stats .stat:not(.dk){background:linear-gradient(135deg,#0D508A 0%,#003d74 52%,#003568 100%)}
+body.pn-teacher.dark .stats .stat:not(.dk){background:linear-gradient(135deg,#003568 0%,#00305e 55%,#002951 100%)}
+body.pn-teacher .dlg-bg{background:rgba(0,36,71,.5)}
+body.pn-teacher{--zr:#003d74;--zr-bg:#F5F2EC}
+body.pn-teacher.dark{--zr:#D7D0C0}
+body.pn-teacher .hero-ic i,body.pn-teacher .hero-ic svg{color:#E8E3D6;stroke:#E8E3D6}
+body.pn-teacher.dark .it,body.pn-teacher.dark .sv-ic{background:#F5F2EB}
+body.pn-teacher.dark .it i,body.pn-teacher.dark .it svg,body.pn-teacher.dark .sv-ic i,body.pn-teacher.dark .sv-ic svg{color:#002447;stroke:#002447}
+body.pn-teacher.dark .h-ic,body.pn-teacher.dark .card h3>i,body.pn-teacher.dark .card h3>svg,body.pn-teacher.dark .sec h2>i,body.pn-teacher.dark .sec h2>svg,body.pn-teacher.dark .sv-sec>i,body.pn-teacher.dark .sv-sec>svg,body.pn-teacher.dark .dc-empty i,body.pn-teacher.dark .dc-empty svg,body.pn-teacher.dark .dc-drop i,body.pn-teacher.dark .dc-drop svg,body.pn-teacher.dark .row>i,body.pn-teacher.dark .row>svg{color:#F8F6F2;stroke:#F8F6F2}
+body.pn-teacher.dark .it,body.pn-teacher.dark .sv-ic{background:linear-gradient(145deg,#FAF9F5 0%,#F5F2EB 45%,#E8E3D7 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -2px 4px rgba(0,0,0,.12),0 0 14px rgba(248,246,242,.22),0 4px 10px rgba(0,0,0,.35)}
+body.pn-teacher.dark .card,body.pn-teacher.dark .cls-card{border:1px solid rgba(248,246,242,.14)}
+body.pn-teacher.dark .btn:not(.o):not(.d),body.pn-teacher.dark .chip.on,body.pn-teacher.dark .seg button.on{box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 0 16px rgba(248,246,242,.28)}
+body.pn-teacher.dark .nav button.on i,body.pn-teacher.dark .nav button.on svg,body.pn-teacher.dark .avatar{box-shadow:0 0 14px rgba(248,246,242,.35)}
+body.pn-teacher.dark .bar i{box-shadow:0 0 8px rgba(248,246,242,.45)}
+body.pn-teacher.dark .h-ic,body.pn-teacher.dark .card h3>i,body.pn-teacher.dark .card h3>svg,body.pn-teacher.dark .sec h2>i,body.pn-teacher.dark .sec h2>svg,body.pn-teacher.dark .sv-sec>i,body.pn-teacher.dark .sv-sec>svg{filter:drop-shadow(0 0 4px rgba(248,246,242,.45))}
+body.pn-teacher.dark .dlg{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 20px 50px rgba(0,0,0,.6),0 0 30px rgba(248,246,242,.08)}
+
+/* ── react-ui */
+body.pn-teacher.dark{--rx-rim:rgba(0,61,116,.35)}
+body.pn-teacher .rx-route{background:linear-gradient(270deg,#003d74,#003262)}
+body.pn-teacher.dark .rx-route{background:linear-gradient(270deg,#F5F2EB,#003d74)}
+body.pn-teacher .rx-toast{box-shadow:0 14px 34px rgba(0,36,71,.22)}
+body.pn-teacher.dark .rx-toast{background:linear-gradient(160deg,#003160,#002A50)}
+body.pn-teacher .rx-t-ic{color:#F8F6F2}
+body.pn-teacher.dark .rx-toast.success .rx-t-ic{background:linear-gradient(225deg,#F5F2EB,#E4DFD2);color:#002447}
+body.pn-teacher.dark .rx-t-act{color:#F8F6F2}
+body.pn-teacher .rx-t-bar{background:linear-gradient(270deg,#003d74,#003262)}
+body.pn-teacher .rx-toast.error .rx-t-bar{background:#003d74}
+body.pn-teacher.dark .rx-t-bar{background:linear-gradient(270deg,#F5F2EB,#003d74)}
+body.pn-teacher .rx-bg{background:rgba(0,36,71,.52)}
+body.pn-teacher.dark .rx-modal{background:linear-gradient(160deg,#003160,#002c54)}
+body.pn-teacher.dark .rx-m-h b svg{color:#F8F6F2;stroke:#F8F6F2}
+body.pn-teacher .rx-field.err input,body.pn-teacher .rx-field.err select{box-shadow:0 0 0 3px rgba(0,61,116,.18)}
+body.pn-teacher .rx-field input:focus,body.pn-teacher .rx-field select:focus{box-shadow:0 0 0 3px rgba(0,61,116,.18)}
+body.pn-teacher .rx-menu{box-shadow:0 16px 40px rgba(0,36,71,.25)}
+body.pn-teacher.dark .rx-menu{background:#002c54}
+body.pn-teacher.dark .rx-th.on svg{color:#F8F6F2;stroke:#F8F6F2}
+body.pn-teacher .rx-tbl tbody tr:hover td{background:rgba(0,61,116,.07)}
+body.pn-teacher .rx-f-search:focus-within{box-shadow:0 0 0 3px rgba(0,61,116,.18)}
+body.pn-teacher .rx-search{box-shadow:0 18px 44px rgba(0,36,71,.26)}
+body.pn-teacher.dark .rx-search{background:#002c54}
+body.pn-teacher .rx-search mark{background:rgba(0,61,116,.3)}
+body.pn-teacher .rx-live{background:rgba(248,246,242,.14);border:1px solid rgba(248,246,242,.22)}
+body.pn-teacher .rx-live i{background:#F5F2EB}
+
+/* ── tools */
+body.pn-teacher{--rx-bar-g:linear-gradient(270deg,#0d508a,#003d74 55%,#003568)}
+body.pn-teacher .rx-tool-hero .btn.o{background:rgba(248,246,242,.16);color:#F8F6F2;border:1px solid rgba(248,246,242,.28)}
+body.pn-teacher .rx-tool-hero .btn.o:hover{background:rgba(248,246,242,.26)}
+body.pn-teacher .rx-hero-ring{color:#F8F6F2}
+body.pn-teacher .rx-tool-ic{color:#F8F6F2}
+body.pn-teacher .rx-srow:hover{background:rgba(0,61,116,.08)}
+body.pn-teacher .rx-srow.on{border-color:rgba(0,61,116,.45)}
+body.pn-teacher .rx-selbar{color:#F8F6F2;box-shadow:0 18px 40px rgba(0,36,71,.38),inset 0 1px 0 rgba(255,255,255,.14);border:1px solid rgba(248,246,242,.18)}
+body.pn-teacher .rx-sb-cls em{background:rgba(248,246,242,.16)}
+body.pn-teacher .rx-selbar .ic{background:rgba(248,246,242,.14);border-color:rgba(248,246,242,.2);color:#F8F6F2}
+body.pn-teacher .rx-sb-act button{background:rgba(248,246,242,.1);color:#F8F6F2}
+body.pn-teacher .rx-sb-act button:hover{background:rgba(248,246,242,.22)}
+body.pn-teacher.dark .rx-tip{background:#003160}
+body.pn-teacher button.rx-hb:not(:disabled):hover{background:rgba(0,61,116,.08)}
+body.pn-teacher .rx-cal-c:not(.empty):hover{border-color:rgba(0,61,116,.5)}
+body.pn-teacher.dark .rx-cal-c.today .rx-cal-d{color:#002447}
+body.pn-teacher .rx-qa-r input:focus{box-shadow:0 0 0 3px rgba(0,61,116,.18)}
+body.pn-teacher .sc-in.rx-ed:focus{box-shadow:0 0 0 3px rgba(0,61,116,.22)}
+body.pn-teacher .sc-in.rx-ed.dirty:focus{box-shadow:0 0 0 2px var(--zr),0 0 0 5px rgba(0,61,116,.2)}
+body.pn-teacher .rx-ed-t:focus{box-shadow:0 0 0 3px rgba(0,61,116,.2)}
+body.pn-teacher .rx-ed-t.dirty{border-color:rgba(0,61,116,.55)}
+body.pn-teacher .rx-ed-t.bad{box-shadow:0 0 0 3px rgba(0,61,116,.18)}
+body.pn-teacher .rx-addx input:focus{box-shadow:0 0 0 3px rgba(0,61,116,.18)}
+body.pn-teacher .rx-sv-b{background:rgba(248,246,242,.12);color:#F8F6F2}
+body.pn-teacher .rx-sv-b:hover{background:rgba(248,246,242,.24)}
+body.pn-teacher .rx-draft.found{border:1px solid rgba(0,61,116,.4)}
+body.pn-teacher.dark .rx-draft.found svg{color:#F8F6F2}
+body.pn-teacher .rx-dr-act button{color:#F8F6F2}
+body.pn-teacher .rx-pg-b.on{color:#F8F6F2}
+body.pn-teacher .rx-pg-jump input:focus,body.pn-teacher .rx-pg-size select:focus{box-shadow:0 0 0 3px rgba(0,61,116,.18)}
+
+/* ── files */
+body.pn-teacher .fc-drop{border:2px dashed rgba(0,61,116,.65)}
+body.pn-teacher .fc-drop:after{background:rgba(0,61,116,.14)}
+body.pn-teacher .fc-drop-ic{color:#F8F6F2}
+body.pn-teacher .fc-veil{background:rgba(0,36,71,.6)}
+body.pn-teacher .fc-veil>div{color:#F8F6F2;border:2px dashed rgba(248,246,242,.7);background:rgba(0,36,71,.35)}
+body.pn-teacher .fc-q .it{color:#F8F6F2}
+body.pn-teacher .fc-q.err .it{background:var(--r,#003d74)}
+body.pn-teacher .fc-n{background:rgba(0,61,116,.18)}
+body.pn-teacher .fc-eye{background:rgba(0,36,71,.42);color:#F8F6F2}
+body.pn-teacher .fc-row-b:hover{background:rgba(0,61,116,.08)}
+body.pn-teacher .fc-row-b .it{color:#F8F6F2}
+body.pn-teacher .fc-zoom{background:rgba(0,36,71,.82);color:#F8F6F2}
+body.pn-teacher .fc-zoom button:hover{background:rgba(248,246,242,.16)}
+body.pn-teacher .fc-bigic{color:#F8F6F2}
+body.pn-teacher .fc-tbl th{color:#F8F6F2}
+body.pn-teacher .fc-tbl tr:nth-child(even) td{background:rgba(0,61,116,.06)}
+
+/* ── personal */
+body.pn-teacher .dz-cust{color:#F8F6F2;background:rgba(248,246,242,.14);border:1px solid rgba(248,246,242,.28)}
+body.pn-teacher .dz-cust:hover{background:rgba(248,246,242,.26)}
+body.pn-teacher .dz-dot{box-shadow:0 0 0 2px rgba(248,246,242,.35)}
+body.pn-teacher .dz-bar-ic{color:#F8F6F2}
+body.pn-teacher .ac-step.reach .ac-node{color:#F8F6F2}
+body.pn-teacher .ac-fic{color:#F8F6F2}
+body.pn-teacher .ac-strip button{background:rgba(248,246,242,.2)}
+body.pn-teacher.dark .ac-strip button{background:rgba(0,36,71,.18)}
+
+/* ── تنظیم دستی (طراحی نهایی: مرجانی = اقدام و تأکید، سرمه‌ای = ساختار) */
+body.pn-teacher{--tn-tx:#5289BD;--coral:#003d74;--coral-g:linear-gradient(225deg,#003262,#002447);--g-rose:linear-gradient(225deg,#0d508a,#003d74 55%,#003568)}
+body.pn-teacher.dark{--tn-tx:#CAC3B2;--coral-g:linear-gradient(225deg,#0d508a,#003d74)}
+/* زمینه: کرم گرم + درخشش مرجانیِ کم‌رنگ؛ کارت‌ها سفیدتر تا از زمینه جدا شوند */
+body.pn-teacher{background:radial-gradient(70% 38% at 12% 0%,rgba(255,255,255,.7),transparent 70%),radial-gradient(85% 45% at 100% 100%,rgba(201,193,176,.35),transparent 72%),#F8F6F1}
+body.pn-teacher.dark{background:radial-gradient(70% 38% at 12% 0%,rgba(0,61,116,.10),transparent 70%),radial-gradient(85% 45% at 100% 100%,rgba(102,151,197,.16),transparent 72%),#001f3f}
+body.pn-teacher.dark{--bg:#001f3f}
+body.pn-teacher .card,body.pn-teacher .dc-it,body.pn-teacher .cls-card,body.pn-teacher .tbl{background:#FFFFFF;border:1px solid #EBE6DB;box-shadow:0 8px 22px rgba(0,36,71,.07)}
+body.pn-teacher.dark .card,body.pn-teacher.dark .dc-it,body.pn-teacher.dark .cls-card,body.pn-teacher.dark .tbl{background:linear-gradient(160deg,#002A53,#00274a);border-color:#003160}
+body.pn-teacher .ic,body.pn-teacher .search,body.pn-teacher .chip,body.pn-teacher .seg button{background:#FFFFFF;border:1px solid #EBE6DB}
+body.pn-teacher.dark .ic,body.pn-teacher.dark .search,body.pn-teacher.dark .chip,body.pn-teacher.dark .seg button{background:#002A53;border-color:#003160}
+/* دکمه اصلی = مرجانی */
+body.pn-teacher .btn{background:var(--coral-g);color:#fff;box-shadow:0 6px 14px rgba(0,61,116,.30)}
+body.pn-teacher.dark .btn{background:var(--coral-g);color:#fff}
+body.pn-teacher .btn.o,body.pn-teacher.dark .btn.o{background:transparent;color:var(--tx);border:1.5px solid rgba(0,36,71,.18);box-shadow:none}
+body.pn-teacher.dark .btn.o{border-color:rgba(248,246,242,.25)}
+body.pn-teacher .btn.d{background:linear-gradient(225deg,#C9382E,#9C2420);color:#fff;box-shadow:0 6px 14px rgba(156,36,32,.28)}
+/* چیپ/تب فعال = سرمه‌ای (حالت تاریک: مرجانی) */
+body.pn-teacher .chip.on,body.pn-teacher .seg button.on{background:linear-gradient(225deg,#003262,#002447);color:#fff;border-color:transparent}
+body.pn-teacher.dark .chip.on,body.pn-teacher.dark .seg button.on{background:var(--coral-g);color:#fff}
+/* هیرو: سرمه‌ای عمیق با درخشش مرجانی */
+body.pn-teacher .hero{background:linear-gradient(225deg,#002f5c,#002447 70%);color:#fff;border:1px solid rgba(255,255,255,.10)}
+body.pn-teacher .hero:after{background:radial-gradient(circle,#0d508a,#003d74);opacity:.55}
+body.pn-teacher.dark .hero{background:linear-gradient(225deg,#00386E,#002d56 70%)}
+body.pn-teacher .hero-ic i,body.pn-teacher .hero-ic svg{color:#DED8C9;stroke:#DED8C9}
+/* کارت‌های آمار: مرجانی ↔ سرمه‌ای */
+body.pn-teacher .stat{background:var(--g-rose);color:#fff}
+body.pn-teacher .stats .stat:not(.dk),body.pn-teacher.dark .stats .stat:not(.dk){background:var(--g-rose);color:#fff}
+body.pn-teacher .stat.dk,body.pn-teacher .kg .stat:nth-child(4n+2),body.pn-teacher .kg .stat:nth-child(4n+3){background:linear-gradient(225deg,#003262,#002447);color:#fff}
+body.pn-teacher.dark .stat.dk,body.pn-teacher.dark .kg .stat:nth-child(4n+2),body.pn-teacher.dark .kg .stat:nth-child(4n+3){background:linear-gradient(225deg,#003e77,#002f5c)}
+/* ناوبری: مورد فعال مرجانی */
+body.pn-teacher .nav{background:#FDFDFC;border-color:#EBE6DB}
+body.pn-teacher.dark .nav{background:#00274a;border-color:#003160}
+body.pn-teacher .nav button.on{color:#003568}
+body.pn-teacher.dark .nav button.on{color:#D7D0C0}
+body.pn-teacher .nav button.on i,body.pn-teacher .nav button.on svg,body.pn-teacher.dark .nav button.on i,body.pn-teacher.dark .nav button.on svg{background:var(--coral-g);color:#fff}
+@media(min-width:900px){body.pn-teacher .nav button.on,body.pn-teacher.dark .nav button.on{background:var(--coral-g);color:#fff}}
+body.pn-teacher .nav .brand b,body.pn-teacher .logo{background:var(--coral-g);color:#fff}
+body.pn-teacher .drw button.mi.on{background:linear-gradient(225deg,#003262,#002447);color:#fff}
+body.pn-teacher .drw-u{background:linear-gradient(225deg,#002f5c,#002447);color:#fff}
+/* آیکون‌ها: مرجانی روی زمینه‌ی مرجانی‌روشن */
+body.pn-teacher .it,body.pn-teacher .sv-ic{background:#F5F2EC;border-color:#E4DFD2}
+body.pn-teacher .it i,body.pn-teacher .it svg,body.pn-teacher .sv-ic i,body.pn-teacher .sv-ic svg{color:#003d74;stroke:#003d74}
+body.pn-teacher.dark .it,body.pn-teacher.dark .sv-ic{background:rgba(0,61,116,.16);border-color:rgba(0,61,116,.28)}
+body.pn-teacher.dark .it i,body.pn-teacher.dark .it svg,body.pn-teacher.dark .sv-ic i,body.pn-teacher.dark .sv-ic svg{color:#D7D0C0;stroke:#D7D0C0}
+/* نوار پیشرفت و نشان‌ها */
+body.pn-teacher .bar i,body.pn-teacher.dark .bar i{background:linear-gradient(270deg,#0d508a,#003d74)}
+body.pn-teacher .badge{background:#F0EDE4;color:#002447}
+body.pn-teacher.dark .badge{background:#003160;color:#F8F6F2}
+body.pn-teacher .badge.g,body.pn-teacher .t-g{background:#002447;color:#fff}
+body.pn-teacher.dark .badge.g,body.pn-teacher.dark .t-g{background:#F8F6F2;color:#002447}
+body.pn-teacher .badge.r,body.pn-teacher .t-r{background:#003d74;color:#fff}
+/* پیام‌ها */
+body.pn-teacher .msg.me{background:linear-gradient(225deg,#003262,#002447);color:#fff}
+body.pn-teacher.dark .msg.me{background:var(--coral-g);color:#fff}
+/* ورودی‌ها: فوکوس مرجانی */
+body.pn-teacher .field input:focus,body.pn-teacher .field select:focus,body.pn-teacher .f-in:focus{border-color:#003d74;box-shadow:0 0 0 3px rgba(0,61,116,.15)}
+body.pn-teacher .rx-tool-ic{background:var(--coral-g);color:#fff;box-shadow:0 5px 12px rgba(0,61,116,.28)}
+body.pn-teacher .rx-tool:after{opacity:.45}
+body.pn-teacher .tools:not(.two) .btn#g-add{background:var(--coral-g);border-color:transparent;color:#fff}
+/* وضعیت نمره: سبز / کهربایی / قرمز واقعی (نه مرجانیِ برند) تا خوانایی معنایی حفظ شود */
+body.pn-teacher .badge.g,body.pn-teacher .t-g,body.pn-teacher .badge.gr.g,body.pn-teacher .gr.t-g{background:#DDF2E5;color:#1D7447;box-shadow:none}
+body.pn-teacher .badge.y,body.pn-teacher .t-y,body.pn-teacher .badge.gr.y,body.pn-teacher .gr.t-y{background:#FFF0C7;color:#86600A;box-shadow:none}
+body.pn-teacher .badge.r,body.pn-teacher .t-r,body.pn-teacher .badge.gr.r,body.pn-teacher .gr.t-r{background:#FCDDD8;color:#B42318;box-shadow:none}
+body.pn-teacher.dark .badge.g,body.pn-teacher.dark .t-g,body.pn-teacher.dark .badge.gr.g,body.pn-teacher.dark .gr.t-g{background:rgba(74,196,130,.18);color:#8FE0B0}
+body.pn-teacher.dark .badge.y,body.pn-teacher.dark .t-y,body.pn-teacher.dark .badge.gr.y,body.pn-teacher.dark .gr.t-y{background:rgba(240,190,70,.18);color:#F2D27A}
+body.pn-teacher.dark .badge.r,body.pn-teacher.dark .t-r,body.pn-teacher.dark .badge.gr.r,body.pn-teacher.dark .gr.t-r{background:rgba(240,100,90,.2);color:#FFA79E}

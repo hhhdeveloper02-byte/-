@@ -1,0 +1,4 @@
+.mi{width:100%;display:flex;align-items:center;gap:12px;padding:13px 6px;border-bottom:1px solid var(--ln);text-align:right;font-size:14px}
+.mi:last-child{border:0}.mi.out{color:var(--r)}
+.mi i{color:var(--mu)}.mi.out i{color:var(--r)}
+.pf{text-align:center;margin-bottom:10px}.pf .avatar{width:64px;height:64px;font-size:24px}

@@ -1,0 +1,4 @@
+.stars{color:var(--y);letter-spacing:2px;font-size:15px}
+.tag[class*="t-"]{padding-inline-end:12px}
+.sec .chip{flex:none}
+.nav.two{grid-template-columns:repeat(2,1fr)}

@@ -1,0 +1,7 @@
+.pg-svg{width:100%;height:auto;display:block}
+.ch-grid{stroke:var(--ln);stroke-width:1}
+.ch-t{fill:var(--mu);font-size:9px;font-family:inherit}
+.ch-ln{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.ch-dash{stroke-dasharray:5 4}
+.ch-dot{stroke:var(--s);stroke-width:1.5}
+.pg-leg{flex-wrap:wrap;overflow:visible;margin-top:8px}

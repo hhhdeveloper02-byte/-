@@ -1,0 +1,121 @@
+/* v37 — برنامه امتحانی + چیدمان صفحهٔ خانه روی کامپیوتر */
+
+/* ═════ صفحهٔ خانه و برنامهٔ امتحانی روی کامپیوتر: عریض‌تر، به‌جای ستون باریک ۷۶۰ پیکسلی ═════ */
+@media(min-width:900px){
+  .on-wide .main{max-width:1180px;padding-inline:28px}
+  .on-wide .dz-grid{gap:16px;align-items:stretch}
+  .on-wide .dz-cell{display:flex;flex-direction:column}
+  .on-wide .dz-cell>.dz-body{flex:1;display:flex;flex-direction:column}
+  .on-wide .dz-cell>.dz-body>.card{flex:1}
+  /* آمار: دو کارت بزرگ کنار پنج شاخص، در یک ردیف */
+  .on-wide .dz-cell[data-w="stats"]>.dz-body{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px;align-items:stretch}
+  .on-wide .dz-cell[data-w="stats"] .stats,.on-wide .dz-cell[data-w="stats"] .kpis{margin:0}
+  .on-wide .dz-cell[data-w="stats"] .stats+.kpis{margin-top:0!important}
+  .on-wide .dz-cell[data-w="stats"] .kpi{display:flex;flex-direction:column;justify-content:center}
+  .on-wide .rx-tools{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .on-wide .rx-actions .btn{flex:1 1 150px}
+}
+@media(min-width:1280px){
+  .on-wide .dz-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .on-wide .dz-cell.sz-full{grid-column:1/-1}
+}
+
+/* ═════ ویجت و صفحهٔ «برنامه امتحانی» ═════ */
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.ep-page .rx-hero-act .btn{white-space:nowrap}
+@media(max-width:559px){.ep-page .rx-hero-act .btn{padding:8px 10px;font-size:12px}.ep-page .rx-hero-act .btn svg{display:none}}
+.ep-w h3{display:flex;align-items:center;gap:8px}
+.ep-row{gap:12px;justify-content:flex-start;text-align:right}
+.ep-day{flex:none;width:46px;height:50px;border-radius:14px;background:var(--s2);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.25}
+.ep-day small{font-size:10px;color:var(--mu)}
+.ep-day b{font-size:17px}
+.ep-tx{display:flex;flex-direction:column;min-width:0;flex:1;text-align:right}
+.ep-tx b{font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ep-tx small{color:var(--mu);font-size:11.5px}
+.ep-add{width:100%;justify-content:center;margin-top:10px}
+
+.ep-card h3,.ep-listhead h3{display:flex;align-items:center;gap:8px;margin:0 0 4px}
+.ep-hint{margin:0 0 10px}
+.ep-scroll{overflow-x:auto;margin-inline:-6px;padding:0 6px 6px;-webkit-overflow-scrolling:touch}
+.ep-tbl{border-collapse:separate;border-spacing:6px;width:100%;min-width:1040px;table-layout:fixed}
+.ep-tbl thead th:first-child{width:128px}
+.ep-tbl tbody th{overflow:hidden;text-overflow:ellipsis}
+.ep-tbl th{font-weight:700;font-size:12px;white-space:nowrap}
+.ep-tbl thead th{text-align:center;color:var(--mu);padding:7px 0;border-radius:12px}
+.ep-tbl thead th small{display:block;font-size:10.5px;font-weight:500}
+.ep-tbl thead th b{display:block;font-size:12.5px;color:var(--tx)}
+.ep-tbl thead th.today{background:rgba(0,50,98,.09);color:var(--tx)}
+.ep-tbl thead th.today b{color:var(--tx)}
+body.dark .ep-tbl thead th.today{background:rgba(255,255,255,.12)}
+.ep-tbl tbody th{font-size:13px;font-weight:800;color:var(--tx);text-align:right;padding-inline-end:10px;position:sticky;inset-inline-start:0;background:var(--s);z-index:1}
+.ep-tbl td{padding:0}
+.ep-free,.ep-busy{width:100%;height:62px;border-radius:14px}
+.ep-free{border:1px dashed rgba(0,50,98,.16);background:transparent;color:var(--mu);display:grid;place-items:center;transition:background .15s,border-color .15s}
+body.dark .ep-free{border-color:rgba(255,255,255,.18)}
+.ep-free svg{width:16px;height:16px;opacity:.35}
+.ep-free:hover svg{opacity:.9}
+.ep-free:hover{background:var(--s2);border-color:var(--ac)}
+.ep-busy{background:rgba(0,50,98,.09);color:var(--tx);border:1px solid rgba(0,50,98,.14);border-inline-start:4px solid #003262;font-size:11px;font-weight:600;line-height:1.45;padding:3px 8px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;overflow-wrap:anywhere;transition:background .15s}
+.ep-busy:hover{background:rgba(0,50,98,.16)}
+body.dark .ep-busy{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.18);border-inline-start-color:#F5F2EB;color:#fff}
+body.dark .ep-busy:hover{background:rgba(255,255,255,.18)}
+.ep-busy.clash{background:rgba(180,35,24,.10);color:#B42318;border-color:rgba(180,35,24,.25);border-inline-start-color:#B42318}
+body.dark .ep-busy.clash{background:rgba(240,100,90,.18);color:#FFC9C3;border-color:rgba(240,100,90,.3);border-inline-start-color:#F0645A}
+
+.ep-listhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:18px 0 10px}
+.ep-days{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:900px){.ep-days{grid-template-columns:1fr 1fr}}
+.ep-day-card{margin-bottom:0}
+.ep-day-card h4{margin:0 0 4px;font-size:14px;display:flex;align-items:center;gap:8px}
+.ep-it{gap:10px}
+.ep-act{display:flex;gap:6px;flex:none}
+
+/* پیام تداخل در پنجرهٔ ثبت */
+.ep-warn{background:#FCDDD8;color:#7A1A10;border-radius:14px;padding:12px;font-size:12.5px;margin-top:4px}
+body.dark .ep-warn{background:rgba(240,100,90,.18);color:#FFC9C3}
+.ep-warn b{display:flex;align-items:center;gap:6px;font-size:13px}
+.ep-warn b svg{width:16px;height:16px}
+.ep-warn ul{margin:6px 0;padding-inline-start:18px}
+.ep-warn small{opacity:.8}
+.ep-sug{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.ep-okmsg{display:flex;align-items:center;gap:6px;background:rgba(31,122,77,.12);color:#1F7A4D;border-radius:14px;padding:10px 12px;font-size:12.5px;font-weight:700;margin-top:4px}
+body.dark .ep-okmsg{background:rgba(127,214,164,.14);color:#7FD6A4}
+.ep-okmsg svg{width:16px;height:16px}
+
+body.dark .ep-tbl tbody th{background:#263341;border-radius:12px;padding-inline:12px}
+
+/* ═════ یکدست‌سازی رنگ جدول برنامه امتحانی: کرم + سرمه‌ای ═════ */
+.ep-tbl thead th,.ep-tbl tbody th{background:transparent}
+.ep-tbl thead th.today{background:#002447;color:#F5F2EB}
+.ep-tbl thead th.today small,.ep-tbl thead th.today b{color:#F5F2EB}
+.ep-free{border-color:#DDD6C6;background:#FCFBF8}
+.ep-free:hover{background:#F3EEE3;border-color:#002447}
+.ep-busy{background:#F3EEE3;border-color:#E4DDCB;border-inline-start-color:#002447;color:#002447}
+.ep-busy:hover{background:#EAE3D2}
+.ep-busy.clash{background:#FBE4E0;border-color:#F0C4BE;border-inline-start-color:#B42318;color:#9C2420}
+body.dark .ep-tbl thead th,body.dark .ep-tbl tbody th{background:transparent}
+body.dark .ep-tbl thead th.today{background:#F5F2EB;color:#1A222C}
+body.dark .ep-tbl thead th.today small,body.dark .ep-tbl thead th.today b{color:#1A222C}
+body.dark .ep-free{background:transparent;border-color:rgba(245,242,235,.22)}
+body.dark .ep-free:hover{background:rgba(245,242,235,.08);border-color:#F5F2EB}
+body.dark .ep-busy{background:rgba(245,242,235,.12);border-color:rgba(245,242,235,.2);border-inline-start-color:#F5F2EB;color:#fff}
+body.dark .ep-busy:hover{background:rgba(245,242,235,.2)}
+body.dark .ep-busy.clash{background:rgba(240,100,90,.18);border-color:rgba(240,100,90,.3);border-inline-start-color:#F0645A;color:#FFC9C3}
+.ep-tbl th,.ep-tbl td{border:0;box-shadow:none}
+.ep-tbl tbody th{border-bottom:1px solid #E9E3D5;border-radius:0}
+body.dark .ep-tbl tbody th{border-bottom:1px solid rgba(245,242,235,.14);border-radius:0}
+
+/* ═════ نوع امتحان: ترم/مستمر (روز را قفل می‌کند) و عادی ═════ */
+.ep-tag{display:block;font-style:normal;font-size:9.5px;font-weight:700;margin:3px auto 0;padding:1px 7px;border-radius:10px;width:max-content;background:#002447;color:#F5F2EB}
+body.dark .ep-tag{background:#F5F2EB;color:#1A222C}
+.ep-tbl thead th.today .ep-tag{background:#F5F2EB;color:#002447}
+body.dark .ep-tbl thead th.today .ep-tag{background:#1A222C;color:#F5F2EB}
+.badge.ep-term{background:#002447;color:#F5F2EB;box-shadow:none}
+body.dark .badge.ep-term{background:#F5F2EB;color:#1A222C}
+.ep-busy.term{background:#002447;border-color:#002447;border-inline-start-color:#002447;color:#F5F2EB;position:relative}
+.ep-busy.term:hover{background:#00366a}
+.ep-busy .ep-lock{position:absolute;top:4px;inset-inline-end:5px;display:grid;opacity:.75}
+.ep-busy .ep-lock svg{width:11px;height:11px}
+body.dark .ep-busy.term{background:#F5F2EB;border-color:#F5F2EB;color:#1A222C}
+body.dark .ep-busy.term:hover{background:#fff}
+.ep-busy.term.clash{background:#B42318;border-color:#B42318;color:#fff}
